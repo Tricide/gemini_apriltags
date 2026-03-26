@@ -1,3 +1,3 @@
-/home/camerons/Documents/UVA/Yr1Sm2/Synthesis Design II/gemini_apriltags/build/CMakeFiles/updated_camera_localization.dir
-/home/camerons/Documents/UVA/Yr1Sm2/Synthesis Design II/gemini_apriltags/build/CMakeFiles/edit_cache.dir
-/home/camerons/Documents/UVA/Yr1Sm2/Synthesis Design II/gemini_apriltags/build/CMakeFiles/rebuild_cache.dir
+C:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags/build/CMakeFiles/updated_camera_localization.dir
+C:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags/build/CMakeFiles/ZERO_CHECK.dir

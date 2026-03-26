@@ -1,0 +1,10 @@
+^C:\USERS\TRICI\DOCUMENTS\COLLEGE\UVA - YR1SM2\GEMINI_APRILTAGS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags" "-BC:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags/build" --check-stamp-file "C:/Users/trici/Documents/College/UVA - Yr1Sm2/gemini_apriltags/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
